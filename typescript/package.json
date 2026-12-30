@@ -1,0 +1,52 @@
+{
+  "name": "@cantara/whydah-pqc-verify",
+  "version": "0.1.0-dev.0",
+  "description": "Verify Whydah RS256, ML-DSA-65 and experimental hybrid post-quantum ID tokens",
+  "license": "Apache-2.0",
+  "repository": "github:Cantara/whydah-pqc-verify",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./portable": {
+      "types": "./dist/portable.d.ts",
+      "default": "./dist/portable.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test test/vectors.test.mjs",
+    "prepare": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "@types/node": "^24",
+    "@noble/post-quantum": "^0.8.2",
+    "@noble/curves": "^2.5.2",
+    "@noble/hashes": "^2.5.1"
+  },
+  "peerDependencies": {
+    "@noble/post-quantum": "^0.8.2",
+    "@noble/curves": "^2.5.2",
+    "@noble/hashes": "^2.5.1"
+  },
+  "peerDependenciesMeta": {
+    "@noble/post-quantum": {
+      "optional": true
+    },
+    "@noble/curves": {
+      "optional": true
+    },
+    "@noble/hashes": {
+      "optional": true
+    }
+  }
+}
