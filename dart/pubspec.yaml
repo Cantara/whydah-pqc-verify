@@ -1,0 +1,13 @@
+name: whydah_pqc_verify
+description: Verify Whydah RS256, ML-DSA-65 and experimental hybrid post-quantum ID tokens.
+version: 0.1.0-dev.0
+repository: https://github.com/Cantara/whydah-pqc-verify
+environment:
+  sdk: ^3.10.0
+dependencies:
+  # Pure Dart. Neither pqcrypto nor its ML-DSA has had an independent audit that we know of.
+  pqcrypto: 0.5.0
+  cryptography: ^2.9.0
+  crypto: ^3.0.0
+dev_dependencies:
+  test: ^1.25.0
