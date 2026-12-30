@@ -7,7 +7,7 @@ let package = Package(
     // ML-DSA comes from Apple's CryptoKit, which has it from version 26.
     platforms: [.iOS("26.0"), .macOS("26.0")],
     products: [.library(name: "WhydahPQCVerify", targets: ["WhydahPQCVerify"])],
-    dependencies: [.package(url: "https://github.com/apple/swift-crypto.git", "4.0.0"..<"6.0.0")],
+    dependencies: [.package(url: "https://github.com/apple/swift-crypto.git", "4.0.0"..<"4.5.2")],
     targets: [
         .target(
             name: "WhydahPQCVerify",
