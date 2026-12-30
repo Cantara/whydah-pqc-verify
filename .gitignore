@@ -1,0 +1,12 @@
+target/
+__pycache__/
+*.egg-info/
+build/
+node_modules/
+dist/
+bin/
+obj/
+.build/
+Package.resolved
+.dart_tool/
+pubspec.lock
